@@ -1,135 +1,112 @@
-# 👋 Hi, I'm Anik Sarkar
+<div align="center">
 
-\<h3 align="center">
-&#x20; 🚀 Aspiring Full-Stack Developer | AI & ML Student | Tech Enthusiast
-\</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0D1117,50:0B3A5B,100:00C2FF&text=Anik%20Sarkar&fontColor=ffffff&fontSize=64&fontAlignY=40&desc=AI%20%26%20ML%20Student%20%C2%B7%20Aspiring%20Full-Stack%20Developer&descAlignY=62&descSize=18&descColor=A8DADC" alt="Anik Sarkar" width="100%"/>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Frontend+Developer;Learning+Full-Stack+Development;Exploring+Artificial+Intelligence;Building+Projects+That+Matter](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=650\&lines=Frontend+Developer;Learning+Full-Stack+Development;Exploring+Artificial+Intelligence;Building+Projects+That+Matter)" alt="Typing SVG" /> \</p>
+<a href="https://github.com/Anik-2812">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00C2FF&center=true&vCenter=true&width=620&height=40&lines=Frontend+Developer+in+the+making;Learning+Full-Stack+Development;Exploring+Artificial+Intelligence;Building+projects+that+matter" alt="Typing SVG" />
+</a>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Anik-2812&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Anik-2812\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile views" />   \<img src="[https://img.shields.io/github/followers/Anik-2812?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/Anik-2812?label=Followers\&style=flat\&color=blue)" alt="GitHub followers" />   \<img src="[https://img.shields.io/github/stars/Anik-2812?label=Total%20Stars&style=flat&color=yellow](https://img.shields.io/github/stars/Anik-2812?label=Total%20Stars\&style=flat\&color=yellow)" alt="GitHub stars" /> \</p>
+<br/>
 
----
+[**About**](#-about) &nbsp;•&nbsp; [**Project**](#-featured-project) &nbsp;•&nbsp; [**Tech Stack**](#-tech-stack) &nbsp;•&nbsp; [**Analytics**](#-github-analytics) &nbsp;•&nbsp; [**Contact**](#-lets-connect)
 
-## 🧑‍💻 About Me
+<br/>
 
-- 🎓 I'm an Artificial Intelligence & Machine Learning student.
-- 🌱 Currently learning **Full-Stack Development**.
-- 💻 Interested in Frontend Development and Artificial Intelligence.
-- 🔭 Currently working on [Legal Metrology Compliance System](https://github.com/Anik-2812/Legal-Metrology-Compliance-System).
-- 🎯 My goal is to become a skilled Full-Stack Developer.
-- 💡 I love turning curiosity into code.
-- 📫 Reach me at [**anik41230@gmail.com**](mailto\:anik41230@gmail.com).
+<img src="https://img.shields.io/badge/Open%20to-Learning%20%26%20Collaboration-00C2FF?style=flat-square&labelColor=0D1117" alt="Open to learning and collaboration"/>
+<img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20AI%20%26%20ML-0B3A5B?style=flat-square&labelColor=0D1117" alt="Focus"/>
+<img src="https://komarev.com/ghpvc/?username=Anik-2812&label=Profile%20Views&color=00C2FF&style=flat-square&labelColor=0D1117" alt="Profile views"/>
 
----
+</div>
+
+<br/>
+
+## 👨‍💻 About
+
+I'm an **Artificial Intelligence & Machine Learning student** who enjoys turning curiosity into code. I'm currently building my foundation in **Full-Stack Development**, with a strong interest in **Frontend Development** and **Artificial Intelligence**.
+
+| | |
+|:--|:--|
+| 🔭 **Currently building** | [Legal Metrology Compliance System](https://github.com/Anik-2812/Legal-Metrology-Compliance-System) |
+| 🌱 **Currently learning** | Full-Stack Development |
+| 🎯 **Goal** | Become a skilled Full-Stack Developer |
+| 📫 **Reach me at** | [anik41230@gmail.com](mailto:anik41230@gmail.com) |
+
+<br/>
 
 ## 🚀 Featured Project
 
-### ⚖️ Legal Metrology Compliance System
+<div align="center">
 
+<a href="https://github.com/Anik-2812/Legal-Metrology-Compliance-System">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anik-2812&repo=Legal-Metrology-Compliance-System&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Legal Metrology Compliance System" width="480"/>
+</a>
+
+**⚖️ Legal Metrology Compliance System**<br/>
 A project focused on Legal Metrology compliance and digital solutions.
 
-🔗 [View Project on GitHub](https://github.com/Anik-2812/Legal-Metrology-Compliance-System)
+<a href="https://github.com/Anik-2812/Legal-Metrology-Compliance-System">
+  <img src="https://img.shields.io/badge/View%20on%20GitHub-0B3A5B?style=for-the-badge&logo=github&logoColor=white" alt="View on GitHub"/>
+</a>
 
----
+</div>
 
-## 🛠️ Languages and Tools
+<br/>
 
-\<p align="center">
-&#x20; \<a href="[https://www.w3.org/html/](https://www.w3.org/html/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=html](https://skillicons.dev/icons?i=html)" width="45" alt="HTML"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.w3schools.com/css/](https://www.w3schools.com/css/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=css](https://skillicons.dev/icons?i=css)" width="45" alt="CSS"/>
-&#x20; \</a>
-&#x20; \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=javascript](https://skillicons.dev/icons?i=javascript)" width="45" alt="JavaScript"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.python.org/](https://www.python.org/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="45" alt="Python"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.java.com/](https://www.java.com/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" width="45" alt="Java"/>
-&#x20; \</a>
-&#x20; \<a href="[https://en.cppreference.com/w/c](https://en.cppreference.com/w/c)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=c](https://skillicons.dev/icons?i=c)" width="45" alt="C"/>
-&#x20; \</a>
-&#x20; \<a href="[https://isocpp.org/](https://isocpp.org/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=cpp](https://skillicons.dev/icons?i=cpp)" width="45" alt="C++"/>
-&#x20; \</a>
-&#x20; \<a href="[https://git-scm.com/](https://git-scm.com/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="45" alt="Git"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/](https://github.com/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" width="45" alt="VS Code"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linux.org/](https://www.linux.org/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" width="45" alt="Linux"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.arduino.cc/](https://www.arduino.cc/)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=arduino](https://skillicons.dev/icons?i=arduino)" width="45" alt="Arduino"/>
-&#x20; \</a>
-\</p>
+## 🛠️ Tech Stack
 
----
+<div align="center">
+
+| | |
+|:--:|:--|
+| **Web** | <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> |
+| **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/> |
+| **Tools** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/> <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/> |
+
+</div>
+
+<br/>
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Anik-2812&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Anik-2812\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Anik-2812&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Anik-2812\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</p>
+<div align="center">
 
-### 🔥 Contribution Streak
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Anik-2812&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117" alt="GitHub Statistics"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anik-2812&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages"/>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Anik-2812&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Anik-2812\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
-\</p>
+<img src="https://streak-stats.demolab.com?user=Anik-2812&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Contribution Streak"/>
 
-### 🏆 GitHub Trophies
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Anik-2812&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" width="100%" alt="Contribution Activity Graph"/>
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Anik-2812&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1](https://github-profile-trophy.vercel.app/?username=Anik-2812\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&row=1)" alt="GitHub Trophies"/>
-\</p>
+<img src="https://gitshine.com/trophy?username=Anik-2812&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies"/>
 
-### 📈 Contribution Activity Graph
+<br/>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Anik-2812&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Anik-2812\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="Contribution Activity Graph"/>
-\</p>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAnik-2812&query=%24.public_repos&label=Repositories&color=0B3A5B&logo=github&style=flat-square&labelColor=0D1117" alt="Public Repositories"/>
+<img src="https://img.shields.io/github/followers/Anik-2812?label=Followers&color=0B3A5B&style=flat-square&labelColor=0D1117" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/Anik-2812?label=Stars%20Received&color=0B3A5B&style=flat-square&labelColor=0D1117" alt="Stars"/>
 
----
+</div>
 
-## 📦 GitHub Repository Overview
+<br/>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAnik-2812&query=%24.public_repos&label=Public%20Repositories&color=blue&logo=github&style=for-the-badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAnik-2812\&query=%24.public_repos\&label=Public%20Repositories\&color=blue\&logo=github\&style=for-the-badge)" alt="Public Repositories"/>
-&#x20; \<img src="[https://img.shields.io/github/followers/Anik-2812?label=Followers&color=brightgreen&style=for-the-badge](https://img.shields.io/github/followers/Anik-2812?label=Followers\&color=brightgreen\&style=for-the-badge)" alt="Followers"/>
-&#x20; \<img src="[https://img.shields.io/github/stars/Anik-2812?label=Stars%20Received&color=yellow&style=for-the-badge](https://img.shields.io/github/stars/Anik-2812?label=Stars%20Received\&color=yellow\&style=for-the-badge)" alt="Stars"/>
-\</p>
+## 🤝 Let's Connect
 
----
+<div align="center">
 
-## 🤝 Connect With Me
+<a href="https://www.linkedin.com/in/anik-sarkar-217520448/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:anik41230@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.instagram.com/anik_sarkar.329/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/anik-sarkar-217520448/](https://www.linkedin.com/in/anik-sarkar-217520448/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.instagram.com/anik_sarkar.329/](https://www.instagram.com/anik_sarkar.329/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:anik41230\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>
-&#x20; \</a>
-\</p>
+<br/><br/>
 
----
+*"Great things are built one line of code at a time."*
 
-\<p align="center">
-&#x20; ⭐ \<b>Thanks for visiting my profile!\</b> ⭐
-&#x20; \<br/>
-&#x20; \<i>"Great things are built one line of code at a time."\</i>
-\</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00C2FF,50:0B3A5B,100:0D1117&section=footer" alt="Footer" width="100%"/>
+
+</div>
